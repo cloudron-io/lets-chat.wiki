@@ -6,7 +6,9 @@ Retrieve the list of all rooms as a JSON list of rooms
 
 For example:
 
-`    [{
+```
+[
+  {
     "id": "54b881cc1d0e11af0e0180f9",
     "slug": "lobby",
     "name": "Lobby",
@@ -14,8 +16,9 @@ For example:
     "lastActive": "2015-01-31T03:12:03.581Z",
     "created": "2015-01-16T03:13:16.588Z",
     "owner": "54b78f39ab48031b077e1f80"
-    }]
-`
+  }
+]
+```
 
 #### Create a room
 
