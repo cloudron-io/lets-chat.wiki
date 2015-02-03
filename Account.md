@@ -16,31 +16,3 @@ For example:
     "avatar": "a74b7ad4ae60e8189e06b572e78366de"
 }
 ```
-
-#### Register new account
-
-`POST /account/register`
-
-Register a new user in the system
-
-For example:
-
-```
-{
-	"username": "newusername",
-	"email": "some@email.com",
-	"password": "PleaseUseSSLforThisFeature",
-	"firstName": "Bob",
-	"lastName": "Smith",
-	"displayName": "New User"
-}
-```
-
-returns `201 Created` and result:
-
-```
-{
-    "status":"success",
-    "message":"You've been registered, please try logging in now!"
-}
-```
