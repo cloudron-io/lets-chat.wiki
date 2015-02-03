@@ -10,4 +10,5 @@
  * [[Environment variables]]
 * [[API]]
  * [[Authentication|API Authentication]]
+ * [[Rooms]]
 * [[Hubot]]
