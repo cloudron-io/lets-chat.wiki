@@ -2,7 +2,7 @@ Enable XMPP-Multi User Chat (MUC) with the following setting:
 
 ```
 xmpp:
-  enable: false
+  enable: true
   debug:
     handled: false
     unhandled: false
