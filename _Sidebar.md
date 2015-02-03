@@ -13,4 +13,5 @@
  * [[Rooms]]
  * [[Messages]]
  * [[Users]]
+ * [[Account]]
 * [[Hubot]]
