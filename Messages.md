@@ -26,6 +26,10 @@ For example:
 ]
 ```
 
+Examples of filtering messages:
+
+`GET /messages?room=54d039092fbe9a8104ad9390`
+
 #### Create a message
 
 `POST /messages`
