@@ -34,7 +34,7 @@ List all messages starting `from` a certain message `id` (not inclusive):
 
 `GET /messages?from=`
 
-Limit number of messages:
+Limit number of returned messages:
 
 `GET /messages?limit=10`
 
