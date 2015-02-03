@@ -10,3 +10,4 @@
  * [[Environment variables]]
 * [[API]]
  * [[Authentication|API Authentication]]
+* [[Hubot]]
