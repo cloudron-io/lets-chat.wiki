@@ -28,26 +28,27 @@ Create a new room.
 
 For example, POSTing the following
 
-`{
-	"slug": "room1",
-	"name": "Room 1",
-	"description": "My Room #1"
+```
+{
+  "slug": "room1",
+  "name": "Room 1",
+  "description": "My Room #1"
 }
-`
+```
 
 will return a `201 Created` and the room details:
 
-`
+```
 {
-id: "54d039092fbe9a8104ad9390"
-slug: "room1"
-name: "Room 1"
-description: "My Room #1"
-lastActive: "2015-02-03T02:57:13.097Z"
-created: "2015-02-03T02:57:13.097Z"
-owner: "54c55225bbdccfca06cdd490"
+  id: "54d039092fbe9a8104ad9390"
+  slug: "room1"
+  name: "Room 1"
+  description: "My Room #1"
+  lastActive: "2015-02-03T02:57:13.097Z"
+  created: "2015-02-03T02:57:13.097Z"
+  owner: "54c55225bbdccfca06cdd490"
 }
-`
+```
 
 #### Retrieve room details
 
@@ -61,17 +62,17 @@ For example:
 
 returns
 
-`
+```
 {
-id: "54d039092fbe9a8104ad9390"
-slug: "room1"
-name: "Room 1"
-description: "My Room #1"
-lastActive: "2015-02-03T02:57:13.097Z"
-created: "2015-02-03T02:57:13.097Z"
-owner: "54c55225bbdccfca06cdd490"
+  id: "54d039092fbe9a8104ad9390"
+  slug: "room1"
+  name: "Room 1"
+  description: "My Room #1"
+  lastActive: "2015-02-03T02:57:13.097Z"
+  created: "2015-02-03T02:57:13.097Z"
+  owner: "54c55225bbdccfca06cdd490"
 }
-`
+```
 
 #### Update a room
 
@@ -85,26 +86,27 @@ For example,
 
 with data
 
-`{
-	"slug": "room1",
-	"name": "Room 1",
-	"description": "Your room"
+```
+{
+  "slug": "room1",
+  "name": "Room 1",
+  "description": "Your room"
 }
-`
+```
 
 returns `200 OK` and response:
 
-`
+```
 {
-    id: "54d039092fbe9a8104ad9390",
-    slug: "room1",
-    name: "Room 1",
-    description: "Your room",
-    lastActive: "2015-02-03T02:57:13.097Z",
-    created: "2015-02-03T02:57:13.097Z",
-    owner: "54c55225bbdccfca06cdd490"
+  id: "54d039092fbe9a8104ad9390",
+  slug: "room1",
+  name: "Room 1",
+  description: "Your room",
+  lastActive: "2015-02-03T02:57:13.097Z",
+  created: "2015-02-03T02:57:13.097Z",
+  owner: "54c55225bbdccfca06cdd490"
 }
-`
+```
 
 #### Retrieve room users
 
@@ -114,14 +116,16 @@ Get the list of active users subscribed to a room
 
 For example,
 
-`
-[{
-	"id": "54c55225bbdccfca06cdd490",
-	"firstName": "John",
-	"lastName": "Smith",
-	"username": "john",
-	"displayName": "John Smith",
-	"avatar": "904f7d6c946702de92b9628d2c2caf9f",
-	"room": "54d039092fbe9a8104ad9390"
-}]
-`
+```
+[
+  {
+    "id": "54c55225bbdccfca06cdd490",
+    "firstName": "John",
+    "lastName": "Smith",
+    "username": "john",
+    "displayName": "John Smith",
+    "avatar": "904f7d6c946702de92b9628d2c2caf9f",
+    "room": "54d039092fbe9a8104ad9390"
+  }
+]
+```
