@@ -2,7 +2,7 @@
 
 `GET /account`
 
-Retrieve user information for current user
+Retrieve information for current user
 
 For example:
 
