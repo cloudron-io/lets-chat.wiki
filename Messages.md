@@ -30,7 +30,7 @@ Filter messages by room using its `:room` identifier in the query string:
 
 `GET /messages?room=54d039092fbe9a8104ad9390`
 
-Specify messages starting `from` a date:
+List all messages starting `from` a certain message `id` (not inclusive):
 
 `GET /messages?from=`
 
