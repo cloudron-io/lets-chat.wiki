@@ -20,7 +20,7 @@ auth:
   providers: [kerberos, local]
 ```
 
-The order in which providers are listed matters; as a user tries to authenticate, they will be autheicated against each provider in the order they're listed.
+The order in which providers are listed matters; as a user tries to authenticate, they will be authenticated against each provider in the order they're listed.
 
 ## Authentication providers
 
@@ -76,5 +76,5 @@ ldap:
 auth:
   login_throttling:
     enable: true
-    login_attempts_before_throttling: 3
+    threshold: 3
 ```
