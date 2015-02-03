@@ -26,9 +26,17 @@ For example:
 ]
 ```
 
-Examples of filtering messages:
+Filter messages by room using its `:room` identifier in the query string:
 
 `GET /messages?room=54d039092fbe9a8104ad9390`
+
+Specify messages starting `from` a date:
+
+`GET /messages?from=`
+
+Limit number of message:
+
+`GET /messages?limit=10`
 
 #### Create a message
 
