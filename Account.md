@@ -21,7 +21,7 @@ For example:
 
 `POST /account/register`
 
-Retrieve user information for current user
+Register a new user in the system
 
 For example:
 
