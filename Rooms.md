@@ -70,6 +70,38 @@ owner: "54c55225bbdccfca06cdd490"
 }
 `
 
+#### Update a room
+
+`PUT /rooms/:room`
+
+Update the details of a room
+
+For example,
+
+`PUT /rooms/54d039092fbe9a8104ad9390`
+
+with data
+
+`{
+	"slug": "room1",
+	"name": "Room 1",
+	"description": "Your room"
+}
+`
+returns `200 OK` and response:
+
+`
+{
+	id: "54d039092fbe9a8104ad9390",
+    slug: "room1",
+    name: "Room 1",
+    description: "Your room",
+    lastActive: "2015-02-03T02:57:13.097Z",
+    created: "2015-02-03T02:57:13.097Z",
+    owner: "54c55225bbdccfca06cdd490"
+}
+`
+
 #### Retrieve room users
 
 `GET /rooms/:room/users`
