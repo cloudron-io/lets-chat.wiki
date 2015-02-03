@@ -2,7 +2,7 @@
 
 `GET /rooms`
 
-Retrieve the list of all rooms as a JSON list of rooms
+Retrieve all rooms in a JSON list
 
 For example:
 
