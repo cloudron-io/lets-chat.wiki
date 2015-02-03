@@ -72,6 +72,8 @@ ldap:
 
 ## Login throttling
 
+Minimize password-guessing attacks by throttling login. After `auth.throttling.threshold` failed login attempts for a user, no more attempts can be made until a period of time elapses. This is period of time grows exponentially with the number of failed attempts until a maximum of 24 hours is reached.
+
 ```
 auth:
   throttling:
