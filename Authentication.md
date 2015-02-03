@@ -74,7 +74,7 @@ ldap:
 
 ```
 auth:
-  login_throttling:
+  throttling:
     enable: true
     threshold: 3
 ```

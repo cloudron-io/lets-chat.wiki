@@ -73,7 +73,7 @@ Below are mappings between the YAML configuration and environment variables.
 |-----------|--------------|
 | auth.local.enable_registration | LCB_AUTH_LOCAL_ENABLE_REGISTRATION |
 | auth.local.password_regex | LCB_AUTH_LOCAL_PASSWORD_REGEX |
-| auth.local.salt| LCB_AUTH_LOCAL_SALT |
+| auth.local.salt | LCB_AUTH_LOCAL_SALT |
 
 ### Kerberos
 
