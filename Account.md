@@ -33,7 +33,8 @@ For example:
 	"firstName": "Bob",
 	"lastName": "Smith",
 	"displayName": "New User"
-}```
+}
+```
 
 returns `201 Created` and result:
 
