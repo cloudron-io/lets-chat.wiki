@@ -19,7 +19,7 @@ For example:
 
 #### Generate new API token
 
-`POST account/token/generate`
+`POST /account/token/generate`
 
 Generate a new API token
 
@@ -35,7 +35,7 @@ For example:
 
 #### Revoke API token
 
-`POST account/token/revoke`
+`POST /account/token/revoke`
 
 Revoke existing API token
 
