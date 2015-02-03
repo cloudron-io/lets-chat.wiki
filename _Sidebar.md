@@ -12,4 +12,5 @@
  * [[Authentication|API Authentication]]
  * [[Rooms]]
  * [[Messages]]
+ * [[Users]]
 * [[Hubot]]
