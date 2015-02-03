@@ -1,5 +1,3 @@
-# Docker
-
 Make sure you have [Docker](https://www.docker.com/) installed. The following is a basic example of how to use the Dockerfile. We recommend reading documentation and/or tutorials, if you have never used Docker before.
 
 ```

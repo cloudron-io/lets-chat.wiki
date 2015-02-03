@@ -1,5 +1,3 @@
-# Authentication
-
 We support three methods of authentication
 
 * Local

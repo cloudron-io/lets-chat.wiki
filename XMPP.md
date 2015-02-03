@@ -1,5 +1,3 @@
-# XMPP
-
 ```
 xmpp:
   enable: false

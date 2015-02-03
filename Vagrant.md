@@ -1,5 +1,3 @@
-# Vagrant
-
 Make sure you have a recent version of [Vagrant](https://www.vagrantup.com/) installed.
 
 ```

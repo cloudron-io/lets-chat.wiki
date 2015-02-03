@@ -1,5 +1,3 @@
-# Files
-
 To configure which file storage provider is used, modify the ```files.provider``` property. Only one provider can be anabled (unlike authentication providers).
 
 ```

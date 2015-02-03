@@ -1,8 +1,4 @@
-# Environment Variables
-
 Below are mappings between the YAML configuration and environment variables.
-
-[[_TOC_]]
 
 ## General
 

@@ -7,4 +7,4 @@
  * [[Authentication]]
  * [[Files]]
  * [[XMPP]]
- * [[Env Variables]]
+ * [[Environment variables]]
