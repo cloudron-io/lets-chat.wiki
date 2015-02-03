@@ -13,20 +13,20 @@ xmpp:
     certPath: ./server.crt
 ```
 
-# Connection Details
+### Connection Details
 
 - Users connect to `xmpp.port` and authenticate with *username*@`xmpp.host`
 - Users get the room list from conference host: conference.`xmpp.host`
 - XMPP Server listens on `xmpp.port`
 
-# Secure Messaging (TLS Support)
+### Secure Messaging (TLS Support)
 
 Protect your XMPP communication by providing the following values for `tls`:
 
 `tls.keyPath` path to the private key of the server in PEM format.
 `tls.certPath` path to the server certificate in PEM format.
 
-# Debugging
+### Debugging
 
 To help you debug XMPP set `xmpp.debug` settings:
 
