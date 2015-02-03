@@ -119,13 +119,13 @@ Retrieve a room's messages given its identifier `:room`
         "room": {
                 "id": "54d039092fbe9a8104ad9390",
                 "name": "Room 1"
-	},
+        },
         "owner": {
                 "id": "54c55225bbdccfca06cdd490",
                 "username": "john",
                 "displayName": "John Smith",
                 "avatar": "904f7d6c946702de92b9628d2c2caf9f"
-	},
+        },
         "text": "Another message",
         "posted": "2015-02-03T03:49:13.168Z"
     }
