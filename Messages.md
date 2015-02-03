@@ -1,0 +1,75 @@
+#### Retrieve all messages
+
+`GET /messages`
+
+Retrieve all messages as a JSON list
+
+For example:
+
+```
+[
+    {
+	"id": "54b343437f5681b404fe74a1",
+	"room": {
+		"id": "54b33a8f79deea2116f15c1c",
+		"name": "Lobby"
+	},
+	"owner": {
+		"id": "54b33a7a79deea2116f15c1b",
+		"username": "John",
+		"displayName": "John Smith",
+		"avatar": "a74b7ad4ae60e8189e06b572e78366de"
+	},
+	"text": "This is a message",
+	"posted": "2015-01-12T03:45:07.265Z"
+    }
+]
+```
+
+#### Create a message
+
+`POST /messages`
+
+POST a message to a room given its identifier
+
+For example:
+
+```
+{"text":"hello there, this is a message"}
+```
+
+returns `201 Created` and result:
+
+```
+{
+	"id": "54d044fc2fbe9a8104ad9391",
+	"room": "54d039092fbe9a8104ad9390",
+	"owner": "54c55225bbdccfca06cdd490",
+	"text": "hello there, this is a message",
+	"posted": "2015-02-03T03:48:12.600Z"
+}
+```
+
+#### Create a room message
+
+`POST /room/:room/messages`
+
+An alternative way to POST a message to a room given its identifier `:room`:
+
+For example:
+
+```
+{"text":"hello there, this is a message"}
+```
+
+returns `201 Created` and result:
+
+```
+{
+	"id": "54d044fc2fbe9a8104ad9391",
+	"room": "54d039092fbe9a8104ad9390",
+	"owner": "54c55225bbdccfca06cdd490",
+	"text": "hello there, this is a message",
+	"posted": "2015-02-03T03:48:12.600Z"
+}
+```
