@@ -76,3 +76,44 @@ returns `201 Created` and result:
 	"posted": "2015-02-03T03:48:12.600Z"
 }
 ```
+
+#### Retrieve room messages
+
+`GET /room/:room/messages`
+
+Retrieve a room's messages given its identifier `:room`
+
+```
+[
+    {
+	"id": "54d044fc2fbe9a8104ad9391",
+	"room": {
+		"id": "54d039092fbe9a8104ad9390",
+		"name": "Room 1"
+	},
+	"owner": {
+		"id": "54c55225bbdccfca06cdd490",
+		"username": "john",
+		"displayName": "John Smith",
+		"avatar": "904f7d6c946702de92b9628d2c2caf9f"
+	},
+	"text": "Test message",
+	"posted": "2015-02-03T03:48:12.600Z"
+    },
+    {
+	"id": "54d045392fbe9a8104ad9392",
+	"room": {
+		"id": "54d039092fbe9a8104ad9390",
+		"name": "Room 1"
+	},
+	"owner": {
+		"id": "54c55225bbdccfca06cdd490",
+		"username": "john",
+		"displayName": "John Smith",
+		"avatar": "904f7d6c946702de92b9628d2c2caf9f"
+	},
+	"text": "Another message",
+	"posted": "2015-02-03T03:49:13.168Z"
+    }
+]
+```
