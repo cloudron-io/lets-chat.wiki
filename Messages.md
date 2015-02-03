@@ -34,7 +34,7 @@ Specify messages starting `from` a date:
 
 `GET /messages?from=`
 
-Limit number of message:
+Limit number of messages:
 
 `GET /messages?limit=10`
 
