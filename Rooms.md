@@ -88,11 +88,12 @@ with data
 	"description": "Your room"
 }
 `
+
 returns `200 OK` and response:
 
 `
 {
-	id: "54d039092fbe9a8104ad9390",
+    id: "54d039092fbe9a8104ad9390",
     slug: "room1",
     name: "Room 1",
     description: "Your room",
