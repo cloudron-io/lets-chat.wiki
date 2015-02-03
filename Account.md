@@ -17,33 +17,29 @@ For example:
 }
 ```
 
-#### Generate new API token
+#### Register new account
 
-`POST /account/token/generate`
+`POST /account/register`
 
-Generate a new API token
+Retrieve user information for current user
 
 For example:
 
 ```
 {
-    status: "success"
-    message: "Token generated."
-    token: "NTRjNTUyMjViYmRjY2ZjYTA2Y2RkNDkwOmEyNTc0YjIyOGFiYmExMjQwZmZiYWQyM2VmOGJiZDBlNTc2NGU4MWFmNTJkN2U4Mw=="
-}
-```
+	"username": "newusername",
+	"email": "some@email.com",
+	"password": "PleaseUseSSLforThisFeature",
+	"firstName": "Bob",
+	"lastName": "Smith",
+	"displayName": "New User"
+}```
 
-#### Revoke API token
-
-`POST /account/token/revoke`
-
-Revoke existing API token
-
-For example:
+returns `201 Created` and result:
 
 ```
 {
     "status":"success",
-    "message":"Token revoked."
+    "message":"You've been registered, please try logging in now!"
 }
 ```
