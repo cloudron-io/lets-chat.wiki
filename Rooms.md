@@ -78,4 +78,14 @@ Get the list of active users subscribed to a room
 
 For example,
 
-`[{"id":"54c55225bbdccfca06cdd490","firstName":"John","lastName":"Smith","username":"john","displayName":"John Smith","avatar":"904f7d6c946702de92b9628d2c2caf9f","room":"54d039092fbe9a8104ad9390"}]`
+`
+[{
+	"id": "54c55225bbdccfca06cdd490",
+	"firstName": "John",
+	"lastName": "Smith",
+	"username": "john",
+	"displayName": "John Smith",
+	"avatar": "904f7d6c946702de92b9628d2c2caf9f",
+	"room": "54d039092fbe9a8104ad9390"
+}]
+`
