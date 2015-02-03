@@ -30,12 +30,15 @@ For example:
 
 `POST /messages`
 
-POST a message to a room given its identifier
+POST a message to a room
 
 For example:
 
 ```
-{"text":"hello there, this is a message"}
+{
+    "text":"hello there, this is a message",
+    "room":"54d039092fbe9a8104ad9390"
+}
 ```
 
 returns `201 Created` and result:
@@ -54,7 +57,7 @@ returns `201 Created` and result:
 
 `POST /room/:room/messages`
 
-An alternative way to POST a message to a room given its identifier `:room`:
+An alternative way to POST a message to a room given its identifier `:room`
 
 For example:
 
