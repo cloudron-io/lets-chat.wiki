@@ -1,10 +1,44 @@
-#### Retrieve all messages
+## Table of Contents
+* [`GET /messages`](#get-messages)
+* [`POST /messages`](#post-messages)
+* [`GET /room/:room/messages`](#get-roomroommessages)
+* [`POST /room/:room/messages`](#post-roomroommessages)
 
+
+## `GET /messages`
+
+Retrieves a list of the latest messages.
+
+##### Request
+
+Available query string parameters:
+
+| Param | Example    | Default | Description |
+|-------|------------|---------|-------------|
+| room | ```54b33a8f79deea2116f15c1c``` | | Filter rooms by Room ID |
+| since_id | ```54b343437f5681b404fe74a1``` | | Returns results with an ID greater than (more recent than) the specified ID. |
+| since | ```2015-02-02T01:43:19Z``` | | Returns results with an posted date greater than (more recent than) the specified date. |
+| skip | ```100``` | 500 | Specifies the number of messages to return |
+| includes | ```owner,room``` | | Include detailed information for ```owner``` or ```room``` |
+
+##### Example 1
 `GET /messages`
 
-Retrieve all messages as a JSON list
+```
+[
+  {
+    "id": "54b343437f5681b404fe74a1",
+    "room": "54b33a8f79deea2116f15c1c",
+    "owner": "54b33a7a79deea2116f15c1b",
+    "text": "This is a message",
+    "posted": "2015-01-12T03:45:07.265Z"
+  },
+  ...
+]
+```
 
-For example:
+##### Example 2
+`GET /messages?includes=owner,room`
 
 ```
 [
@@ -22,38 +56,35 @@ For example:
     },
     "text": "This is a message",
     "posted": "2015-01-12T03:45:07.265Z"
-  }
+  },
+  ...
 ]
 ```
 
-###### Query string parameters
+##  `POST /messages`
 
-| Param | Example    | Default | Description |
-|-----------|------------|---------|-------------|
-| room | ```54b33a8f79deea2116f15c1c``` | | Filter rooms by Room ID |
-| since_id | ```54b343437f5681b404fe74a1``` | | Returns results with an ID greater than (more recent than) the specified ID. |
-| since | ```2015-02-02T01:43:19Z``` | | Returns results with an posted date greater than (more recent than) the specified date. |
-| skip | ```100``` | 500 | Specifies the number of messages to return |
-| includes | ```owner,room``` | | Include detailed information for ```owner``` or ```room``` |
+Creates a message.
 
-#### Create a message
+##### Request
 
-`POST /messages`
+| Property | Description  |
+|----------|--------------|
+| room     | Room ID      | 
+| text     | Message text |
 
-POST a message to a room
-
-For example:
-
+##### Example
 ```
+POST /messages
+
 {
   "text":"hello there, this is a message",
   "room":"54d039092fbe9a8104ad9390"
 }
 ```
 
-returns `201 Created` and result:
-
 ```
+201 Created
+
 {
   "id": "54d044fc2fbe9a8104ad9391",
   "room": "54d039092fbe9a8104ad9390",
@@ -63,69 +94,14 @@ returns `201 Created` and result:
 }
 ```
 
-#### Create a room message
+## `GET /room/:room/messages`
 
-`POST /room/:room/messages`
+An alias for [`GET /messages`](#get-messages), that overrides the `room` query string parameter with the URL parameter.
 
-An alternative way to POST a message to a room given its identifier `:room`
+Room ID or slug can be used.
 
-For example:
+## `POST /room/:room/messages`
 
-```
-{
-  "text":"hello there, this is a message"
-}
-```
+An alias for [`POST /messages`](#post-messages), that overrides the `room` property with the URL parameter.
 
-returns `201 Created` and result:
-
-```
-{
-  "id": "54d044fc2fbe9a8104ad9391",
-  "room": "54d039092fbe9a8104ad9390",
-  "owner": "54c55225bbdccfca06cdd490",
-  "text": "hello there, this is a message",
-  "posted": "2015-02-03T03:48:12.600Z"
-}
-```
-
-#### Retrieve room messages
-
-`GET /room/:room/messages`
-
-Retrieve a room's messages given its identifier `:room`
-
-```
-[
-  {
-    "id": "54d044fc2fbe9a8104ad9391",
-    "room": {
-      "id": "54d039092fbe9a8104ad9390",
-      "name": "Room 1"
-    },
-    "owner": {
-      "id": "54c55225bbdccfca06cdd490",
-      "username": "john",
-      "displayName": "John Smith",
-      "avatar": "904f7d6c946702de92b9628d2c2caf9f"
-    },
-    "text": "Test message",
-    "posted": "2015-02-03T03:48:12.600Z"
-  },
-  {
-    "id": "54d045392fbe9a8104ad9392",
-    "room": {
-      "id": "54d039092fbe9a8104ad9390",
-      "name": "Room 1"
-    },
-    "owner": {
-      "id": "54c55225bbdccfca06cdd490",
-      "username": "john",
-      "displayName": "John Smith",
-      "avatar": "904f7d6c946702de92b9628d2c2caf9f"
-    },
-    "text": "Another message",
-    "posted": "2015-02-03T03:49:13.168Z"
-  }
-]
-```
+Room ID or slug can be used.
