@@ -1,4 +1,4 @@
-## Table of Contents
+### Table of Contents
 * [`GET /messages`](#get-messages)
 * [`POST /messages`](#post-messages)
 * [`GET /rooms/:room/messages`](#get-roomsroommessages)
@@ -23,7 +23,6 @@ Available query string parameters:
 
 ##### Example 1
 `GET /messages`
-
 ```
 [
   {
@@ -39,7 +38,6 @@ Available query string parameters:
 
 ##### Example 2
 `GET /messages?includes=owner,room`
-
 ```
 [
   {
@@ -81,7 +79,6 @@ POST /messages
   "room":"54d039092fbe9a8104ad9390"
 }
 ```
-
 ```
 201 Created
 
