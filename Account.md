@@ -1,11 +1,12 @@
-#### Retrieve account information
+### Table of Contents
+* [`GET /account`](#get-account)
 
-`GET /account`
+## `GET /account`
 
 Retrieve information for current user
 
-For example:
-
+##### Example
+`GET /account`
 ```
 {
     "id": "54b33a7a79deea2116f15c1b",
