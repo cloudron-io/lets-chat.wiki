@@ -1,4 +1,4 @@
-## Table of Contents
+### Table of Contents
 * [`GET /rooms`](#get-rooms)
 * [`POST /rooms`](#post-rooms)
 * [`GET /rooms/:room`](#get-roomsroom)
