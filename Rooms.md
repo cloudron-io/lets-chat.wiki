@@ -9,8 +9,8 @@
 
 Retrieve all rooms in a JSON list
 
-For example:
-
+##### Example
+`GET /rooms`
 ```
 [
   {
@@ -29,19 +29,19 @@ For example:
 
 Creates a new room.
 
-For example, POSTing the following
-
+##### Example
 ```
+POST /rooms
+
 {
   "slug": "room1",
   "name": "Room 1",
   "description": "My Room #1"
 }
 ```
-
-will return a `201 Created` and the room details:
-
 ```
+201 Created
+
 {
   id: "54d039092fbe9a8104ad9390"
   slug: "room1"
@@ -57,12 +57,9 @@ will return a `201 Created` and the room details:
 
 Retrieve information about a room given its identifier `:room`
 
-For example:
+##### Example
 
 `GET /rooms/54d039092fbe9a8104ad9390`
-
-returns
-
 ```
 {
   id: "54d039092fbe9a8104ad9390"
@@ -79,23 +76,19 @@ returns
 
 Update the details of a room
 
-For example,
-
-`PUT /rooms/54d039092fbe9a8104ad9390`
-
-with data
-
+##### Example
 ```
+PUT /rooms/54d039092fbe9a8104ad9390
+
 {
   "slug": "room1",
   "name": "Room 1",
   "description": "Your room"
 }
 ```
-
-returns `200 OK` and response:
-
 ```
+200 OK
+
 {
   id: "54d039092fbe9a8104ad9390",
   slug: "room1",
@@ -111,8 +104,8 @@ returns `200 OK` and response:
 
 Get the list of active users subscribed to a room
 
-For example,
-
+##### Example
+`GET /rooms/54d039092fbe9a8104ad9390/users`
 ```
 [
   {
