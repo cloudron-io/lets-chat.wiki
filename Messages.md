@@ -1,8 +1,8 @@
 ## Table of Contents
 * [`GET /messages`](#get-messages)
 * [`POST /messages`](#post-messages)
-* [`GET /room/:room/messages`](#get-roomroommessages)
-* [`POST /room/:room/messages`](#post-roomroommessages)
+* [`GET /rooms/:room/messages`](#get-roomsroommessages)
+* [`POST /rooms/:room/messages`](#post-roomsroommessages)
 
 
 ## `GET /messages`
@@ -94,13 +94,13 @@ POST /messages
 }
 ```
 
-## `GET /room/:room/messages`
+## `GET /rooms/:room/messages`
 
 An alias for [`GET /messages`](#get-messages), that overrides the `room` query string parameter with the URL parameter.
 
 Room ID or slug can be used.
 
-## `POST /room/:room/messages`
+## `POST /rooms/:room/messages`
 
 An alias for [`POST /messages`](#post-messages), that overrides the `room` property with the URL parameter.
 
