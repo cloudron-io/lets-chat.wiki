@@ -9,6 +9,15 @@
 
 Retrieve all rooms in a JSON list
 
+##### Request
+
+Available query string parameters:
+
+| Param | Example    | Default | Description |
+|-------|------------|---------|-------------|
+| skip | ```100``` | 0 | Specifies the number of rooms to skip |
+| take | ```100``` | 500 | Specifies the number of rooms to return |
+
 ##### Example
 `GET /rooms`
 ```
