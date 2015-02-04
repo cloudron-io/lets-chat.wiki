@@ -1,6 +1,11 @@
-#### Retrieve all rooms
+## Table of Contents
+* [`GET /rooms`](#get-rooms)
+* [`POST /rooms`](#post-rooms)
+* [`GET /rooms/:room`](#get-roomsroom)
+* [`PUT /rooms/:room`](#put-roomsroom)
+* [`GET /rooms/:room/users`](#get-roomsroomusers)
 
-`GET /rooms`
+## `GET /rooms`
 
 Retrieve all rooms in a JSON list
 
@@ -20,11 +25,9 @@ For example:
 ]
 ```
 
-#### Create a room
+## `POST /rooms`
 
-`POST /rooms`
-
-Create a new room.
+Creates a new room.
 
 For example, POSTing the following
 
@@ -50,9 +53,7 @@ will return a `201 Created` and the room details:
 }
 ```
 
-#### Retrieve room details
-
-`GET /rooms/:room`
+## `GET /rooms/:room`
 
 Retrieve information about a room given its identifier `:room`
 
@@ -74,9 +75,7 @@ returns
 }
 ```
 
-#### Update a room
-
-`PUT /rooms/:room`
+## `PUT /rooms/:room`
 
 Update the details of a room
 
@@ -108,9 +107,7 @@ returns `200 OK` and response:
 }
 ```
 
-#### Retrieve room users
-
-`GET /rooms/:room/users`
+## `GET /rooms/:room/users`
 
 Get the list of active users subscribed to a room
 
