@@ -28,7 +28,7 @@ For example:
 
 ###### Query string parameters
 
-| Parameter | Example    | Default | Description |
+| Param | Example    | Default | Description |
 |-----------|------------|---------|-------------|
 | room | ```54b33a8f79deea2116f15c1c``` | | Filter rooms by Room ID |
 | since_id | ```54b343437f5681b404fe74a1``` | | Returns results with an ID greater than (more recent than) the specified ID. |
