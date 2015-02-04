@@ -6,6 +6,15 @@
 
 Retrieve the list of users
 
+##### Request
+
+Available query string parameters:
+
+| Param | Example    | Default | Description |
+|-------|------------|---------|-------------|
+| skip | ```100``` | 0 | Specifies the number of users to skip |
+| take | ```100``` | 500 | Specifies the number of users to return |
+
 ##### Example
 `GET /users`
 ```
