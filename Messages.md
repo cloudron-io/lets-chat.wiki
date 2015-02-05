@@ -31,7 +31,7 @@ Available query string parameters:
     "id": "54b343437f5681b404fe74a1",
     "room": "54b33a8f79deea2116f15c1c",
     "owner": "54b33a7a79deea2116f15c1b",
-    "text": "This is a message",
+    "text": "Life finds a way",
     "posted": "2015-01-12T03:45:07.265Z"
   },
   ...
@@ -46,7 +46,7 @@ Available query string parameters:
     "id": "54b343437f5681b404fe74a1",
     "room": {
       "id": "54b33a8f79deea2116f15c1c",
-      "name": "Lobby"
+      "name": "The Control room"
     },
     "owner": {
       "id": "54b33a7a79deea2116f15c1b",
@@ -77,7 +77,7 @@ Creates a message.
 POST /messages
 
 {
-  "text":"hello there, this is a message",
+  "text":"It's a unix system! I know this!",
   "room":"54d039092fbe9a8104ad9390"
 }
 ```
@@ -88,7 +88,7 @@ POST /messages
   "id": "54d044fc2fbe9a8104ad9391",
   "room": "54d039092fbe9a8104ad9390",
   "owner": "54c55225bbdccfca06cdd490",
-  "text": "hello there, this is a message",
+  "text": "It's a unix system! I know this!",
   "posted": "2015-02-03T03:48:12.600Z"
 }
 ```
