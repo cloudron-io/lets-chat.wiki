@@ -7,11 +7,11 @@
 
 ## `GET /messages`
 
-Retrieves a list of the latest messages.
+Retrieves a list of messages.
 
-##### Request
+For consistent paging, you should consider setting `reverse` sorting to 'false'.
 
-Available query string parameters:
+##### Query Parameters
 
 | Param | Example    | Default | Description |
 |-------|------------|---------|-------------|
@@ -20,11 +20,14 @@ Available query string parameters:
 | from | ```2015-02-02T01:43:19Z``` | | Returns results with a posted date greater than (more recent than) the specified date. |
 | to | ```2016-02-02T01:43:19Z``` | | Returns results with a posted date less than or equal to the specified date. |
 | skip | ```100``` |0 | Specifies the number of messages to skip |
-| take | ```100``` | 500 | Specifies the number of messages to return |
-| include | ```owner,room``` | | Include detailed information for ```owner``` or ```room``` |
+| take | ```100``` | 500 | Specifies the number of messages to return (Max: 5000) |
+| reverse | false | true | Reverses order of messages |
+| expand | ```owner,room``` | | Include detailed information for ```owner``` or ```room``` |
 
 ##### Example 1
-`GET /messages`
+```
+GET /messages
+```
 ```
 [
   {
@@ -39,7 +42,9 @@ Available query string parameters:
 ```
 
 ##### Example 2
-`GET /messages?includes=owner,room`
+```
+GET /messages?expand=owner,room
+```
 ```
 [
   {
@@ -65,11 +70,11 @@ Available query string parameters:
 
 Creates a message.
 
-##### Request
+##### Body Parameters
 
 | Property | Description  |
 |----------|--------------|
-| room     | Room ID      | 
+| room     | Room ID      |
 | text     | Message text |
 
 ##### Example
@@ -95,12 +100,20 @@ POST /messages
 
 ## `GET /rooms/:room/messages`
 
-An alias for [`GET /messages`](#get-messages), that overrides the `room` query string parameter with the URL parameter.
+An alias for [`GET /messages`](#get-messages), that overrides the `room` query parameter using the `room` path parameter.
 
-Room ID or slug can be used.
+##### Path Parameters
+
+| Parameter   | Description      |
+|-------------|------------------|
+| room        | Room ID or slug  |
 
 ## `POST /rooms/:room/messages`
 
-An alias for [`POST /messages`](#post-messages), that overrides the `room` property with the URL parameter.
+An alias for [`POST /messages`](#post-messages), that overrides the `room` query parameter using the `room` path parameter.
 
-Room ID or slug can be used.
+##### Path Parameters
+
+| Parameter   | Description      |
+|-------------|------------------|
+| room        | Room ID or slug  |

@@ -6,7 +6,9 @@
 Retrieve information for current user
 
 ##### Example
-`GET /account`
+```
+GET /account
+```
 ```
 {
     "id": "54b33a7a79deea2116f15c1b",
