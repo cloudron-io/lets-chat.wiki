@@ -17,7 +17,8 @@ Available query string parameters:
 |-------|------------|---------|-------------|
 | room | ```54b33a8f79deea2116f15c1c``` | | Filter rooms by Room ID |
 | since_id | ```54b343437f5681b404fe74a1``` | | Returns results with an ID greater than (more recent than) the specified ID. |
-| since | ```2015-02-02T01:43:19Z``` | | Returns results with an posted date greater than (more recent than) the specified date. |
+| from | ```2015-02-02T01:43:19Z``` | | Returns results with an posted date greater than (more recent than) the specified date. |
+| to | ```2016-02-02T01:43:19Z``` | | Returns results with an posted date less than or equal to the specified date. |
 | take | ```100``` | 500 | Specifies the number of messages to return |
 | includes | ```owner,room``` | | Include detailed information for ```owner``` or ```room``` |
 
