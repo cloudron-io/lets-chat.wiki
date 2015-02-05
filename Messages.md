@@ -21,7 +21,7 @@ Available query string parameters:
 | to | ```2016-02-02T01:43:19Z``` | | Returns results with an posted date less than or equal to the specified date. |
 | skip | ```100``` |0 | Specifies the number of messages to skip |
 | take | ```100``` | 500 | Specifies the number of messages to return |
-| includes | ```owner,room``` | | Include detailed information for ```owner``` or ```room``` |
+| include | ```owner,room``` | | Include detailed information for ```owner``` or ```room``` |
 
 ##### Example 1
 `GET /messages`
