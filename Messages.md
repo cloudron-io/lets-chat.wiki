@@ -50,11 +50,11 @@ Available query string parameters:
     },
     "owner": {
       "id": "54b33a7a79deea2116f15c1b",
-      "username": "John",
-      "displayName": "John Smith",
+      "username": "ray",
+      "displayName": "Ray Arnold",
       "avatar": "a74b7ad4ae60e8189e06b572e78366de"
     },
-    "text": "This is a message",
+    "text": "Hold on to your butts.",
     "posted": "2015-01-12T03:45:07.265Z"
   },
   ...
