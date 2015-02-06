@@ -10,7 +10,7 @@
 
 Retrieve all rooms in a JSON list
 
-##### Query Paramters
+##### Query Parameters
 
 | Param | Example    | Default | Description |
 |-------|------------|---------|-------------|
