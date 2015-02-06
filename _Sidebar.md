@@ -12,6 +12,7 @@
  * [[Authentication|API: Authentication]]
  * [[Rooms|API: Rooms]]
  * [[Messages|API: Messages]]
+ * [[Files|API: Files]]
  * [[Users|API: Users]]
  * [[Account|API: Account]]
 * [[Hubot]]
