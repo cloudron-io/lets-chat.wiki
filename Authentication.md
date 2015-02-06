@@ -29,8 +29,8 @@ The order in which providers are listed matters; as a user tries to authenticate
 ```
 auth:
   local:
-    enable_registration: true
-    password_regex: ^.{8,64}$
+    enableRegistration: true
+    passwordRegex: ^.{8,64}$
 ```
 
 ### Kerberos authentication
