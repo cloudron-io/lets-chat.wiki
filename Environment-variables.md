@@ -33,8 +33,9 @@ Below are mappings between the YAML configuration and environment variables.
 | xmpp.debug.unhandled | LCB_XMPP_DEBUG_UNHANDLED |
 | xmpp.port | LCB_XMPP_PORT |
 | xmpp.host | LCB_XMPP_HOST |
-| xmpp.tls.keyPath | LCB_XMPP_TLS_KEY_PATH |
-| xmpp.tls.certPath | LCB_XMPP_TLS_CERT_PATH |
+| xmpp.tls.enable | LCB_XMPP_TLS_ENABLE |
+| xmpp.tls.key | LCB_XMPP_TLS_KEY |
+| xmpp.tls.cert | LCB_XMPP_TLS_CERT |
 
 ## Files
 
@@ -42,13 +43,13 @@ Below are mappings between the YAML configuration and environment variables.
 |-----------|--------------|
 | files.enable | LCB_FILES_ENABLE |
 | files.provider | LCB_FILES_PROVIDER |
-| files.allowed_file_types | LCB_FILES_ALLOWED_FILE_TYPES |
+| files.allowedTypes | LCB_FILES_ALLOWED_TYPES |
 
 ### Local
 
 | YAML Path | Env Variable |
 |-----------|--------------|
-| files.local.upload_dir | LCB_FILES_LOCAL_UPLOAD_DIR |
+| files.local.dir | LCB_FILES_LOCAL_DIR |
 
 ### S3
 
@@ -71,8 +72,8 @@ Below are mappings between the YAML configuration and environment variables.
 
 | YAML Path | Env Variable |
 |-----------|--------------|
-| auth.local.enable_registration | LCB_AUTH_LOCAL_ENABLE_REGISTRATION |
-| auth.local.password_regex | LCB_AUTH_LOCAL_PASSWORD_REGEX |
+| auth.local.enableRegistration | LCB_AUTH_LOCAL_ENABLE_REGISTRATION |
+| auth.local.passwordRegex | LCB_AUTH_LOCAL_PASSWORD_REGEX |
 | auth.local.salt | LCB_AUTH_LOCAL_SALT |
 
 ### Kerberos
