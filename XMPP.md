@@ -9,8 +9,9 @@ xmpp:
   port: 5222
   host: localhost
   tls:
-    keyPath: ./server.key
-    certPath: ./server.crt
+    enable: true
+    key: ./server.key
+    cert: ./server.crt
 ```
 
 #### Connection Details
@@ -25,8 +26,8 @@ xmpp:
 
 Protect your XMPP communication by providing the following values for `tls`:
 
-- `tls.keyPath` path to the private key of the server in PEM format.
-- `tls.certPath` path to the server certificate in PEM format.
+- `tls.key` path to the private key of the server in PEM format.
+- `tls.cert` path to the server certificate in PEM format.
 
 #### Debugging
 
