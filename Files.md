@@ -4,7 +4,7 @@ To configure which file storage provider is used, modify the ```files.provider``
 files:
   enable: true
   provider: local
-  allowed_file_types:
+  allowedTypes:
     - 'image/jpeg'
     - 'image/png'
     - 'image/gif'
@@ -17,7 +17,7 @@ files:
 ```
 files:
   local:
-    upload_dir: uploads
+    dir: uploads
 ```
 
 ### S3 file storage
