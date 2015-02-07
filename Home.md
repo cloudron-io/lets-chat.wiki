@@ -1,3 +1,20 @@
 ![Let's Chat](http://i.imgur.com/Es2KMi6.png)
 
-> This documentation is for Let's Chat 0.3.0
+* [[Installation]]
+ * [[Docker]]
+ * [[Heroku]]
+ * [[Vagrant]]
+* [[Configuration]]
+ * [[Authentication]]
+ * [[Files]]
+ * [[XMPP]]
+ * [[Environment variables]]
+* [[API]]
+ * [[Authentication|API: Authentication]]
+ * [[Rooms|API: Rooms]]
+ * [[Messages|API: Messages]]
+ * [[Files|API: Files]]
+ * [[Users|API: Users]]
+ * [[Account|API: Account]]
+* [[Hubot]]
+
