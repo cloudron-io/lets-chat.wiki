@@ -1,5 +1,5 @@
 ### Table of Contents
-* [`GET /files`](#get-rooms)
+* [`GET /files`](#get-files)
 * [`GET /rooms/:room/files`](#get-roomsroomfiles)
 
 ## `GET /files`
@@ -10,7 +10,7 @@ Retrieve all files in a JSON list
 
 | Param | Example    | Default | Description |
 |-------|------------|---------|-------------|
-| room | ```lobby``` |         | Room ID or slug |
+| room | ```54bff621a1e1aedf3ccd41e4``` |         | Room ID |
 | skip | ```100``` | 0 | Specifies the number of rooms to skip |
 | take | ```100``` | 500 | Specifies the number of rooms to return (Max: 5000) |
 
