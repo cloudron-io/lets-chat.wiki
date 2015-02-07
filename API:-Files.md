@@ -10,6 +10,7 @@ Retrieve all files in a JSON list
 
 | Param | Example    | Default | Description |
 |-------|------------|---------|-------------|
+| room | ```lobby``` |         | Room ID or slug |
 | skip | ```100``` | 0 | Specifies the number of rooms to skip |
 | take | ```100``` | 500 | Specifies the number of rooms to return (Max: 5000) |
 
