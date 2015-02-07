@@ -2,7 +2,7 @@
 * [`GET /files`](#get-rooms)
 * [`GET /rooms/:room/files`](#get-roomsroomfiles)
 
-## `GET /rooms`
+## `GET /files`
 
 Retrieve all files in a JSON list
 
