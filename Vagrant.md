@@ -1,7 +1,7 @@
 Make sure you have a recent version of [Vagrant](https://www.vagrantup.com/) installed.
 
 ```
-git clone -b release/0.3.0 https://github.com/sdelements/lets-chat.git
+git clone https://github.com/sdelements/lets-chat.git
 cd lets-chat
 vagrant up
 ```
