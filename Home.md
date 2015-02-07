@@ -1,4 +1,4 @@
-![Let's Chat](http://i.imgur.com/Es2KMi6.png)
+![Let's Chat](http://i.imgur.com/EiGaST7.png)
 
 * [[Installation]]
  * [[Docker]]
