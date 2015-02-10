@@ -6,7 +6,7 @@ See the [official Node.js installation documentation](https://github.com/joyent/
 
 ### MongoDB (2.0+)
 
-See the [official Node.js installation documentation](http://docs.mongodb.org/manual/installation/).
+See the [official MongoDB installation documentation](http://docs.mongodb.org/manual/installation/).
 
 ### Kerberos 5 Headers
 
