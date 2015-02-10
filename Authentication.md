@@ -35,40 +35,13 @@ auth:
 
 ### Kerberos authentication
 
-```
-auth:
-  kerberos:
-    realm: example.com
-    use_ldap_authorization: false
-    ldap:
-      # Use same settings as LDAP authentication below.
+[See here](https://github.com/sdelements/lets-chat-kerberos)
+
 ```
 
 ### LDAP authentication
 
-```
-ldap:
-  connect_settings:
-    url: ldap://example.com
-  #   tlsOptions:
-  #     ca: ca.pem
-  server_certs: []
-  bind_options:
-    bindDN:
-    bindCredentials:
-  search:
-    base:
-    opts:
-      scope: one
-      filter: (uid={{username}})
-      attributes: []
-  field_mappings:
-    uid: uid
-    firstName: givenName
-    lastName: sn
-    displayName: givenName
-    email: mail
-```
+[See here](https://github.com/sdelements/lets-chat-ldap)
 
 ## Login throttling
 
