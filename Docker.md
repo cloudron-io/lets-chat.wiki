@@ -1,3 +1,5 @@
+The current Docker file creates a Let's Chat container, with no on-board MongoDB instance. It requires a link to a separate Mongo container.
+
 Make sure you have [Docker](https://www.docker.com/) installed. The following is a basic example of how to use the Dockerfile. We recommend reading documentation and/or tutorials, if you have never used Docker before.
 
 ```
