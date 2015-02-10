@@ -8,12 +8,6 @@ See the [official Node.js installation documentation](https://github.com/joyent/
 
 See the [official MongoDB installation documentation](http://docs.mongodb.org/manual/installation/).
 
-### Kerberos 5 Headers
-
-Kerberos headers are shipped with Mac OS X.
-
-If you're using Linux you'll need to install the Kerberos 5 development headers package. It may be called ```krb5-dev``` or ```libkrb5-dev```.
-
 ## Installation
 
 Clone the Let's Chat repository, and install dependencies.
