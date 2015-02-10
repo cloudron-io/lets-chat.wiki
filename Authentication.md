@@ -37,8 +37,6 @@ auth:
 
 [See here](https://github.com/sdelements/lets-chat-kerberos)
 
-```
-
 ### LDAP authentication
 
 [See here](https://github.com/sdelements/lets-chat-ldap)
