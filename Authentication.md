@@ -26,7 +26,7 @@ The order in which providers are listed matters; as a user tries to authenticate
 
 ### Local authentication
 
-This is the default method of authentication specified in `settings.yml.sample`. It was chosen to help team's get up and running as quickly as possible. You should only use it if it follows your security policies. Find out more about it in the following paragraphs.
+This is the default method of authentication specified in `settings.yml.sample`. It was chosen as a default to help teams get up and running as quickly as possible. You probably shouldn't use it unless it follows your security policies. Find out more about it in the following paragraphs.
 
 Users can authenticate using web forms. Users must first self-register in order to use a Lets Chat server. The default authentication settings assume that the server is accessible only by trusted users.
 
