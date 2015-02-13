@@ -5,7 +5,7 @@ Make sure you have [Docker](https://www.docker.com/) installed. The following is
 ```
 docker pull mongo
 
-git clone -b release/0.3.0 https://github.com/sdelements/lets-chat.git
+git clone https://github.com/sdelements/lets-chat.git
 cd lets-chat
 docker build -t lets-chat .
 
