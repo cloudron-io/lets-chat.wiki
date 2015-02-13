@@ -1,12 +1,16 @@
 ## Prerequisites
 
-### Node.js (0.10+)
+###### Node.js (0.10+)
 
 See the [official Node.js installation documentation](https://github.com/joyent/node/wiki/Installation).
 
-### MongoDB (2.0+)
+###### MongoDB (2.0+)
 
 See the [official MongoDB installation documentation](http://docs.mongodb.org/manual/installation/).
+
+###### Python (2.7.x)
+
+Required by [node-gyp](https://github.com/TooTallNate/node-gyp).
 
 ## Installation
 
