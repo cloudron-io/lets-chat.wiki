@@ -37,7 +37,7 @@ auth:
     passwordRegex: ^.{8,64}$
 ```
 
-### Security Notes
+#### Important Security Notes
 
 - You can turn off self-registration with the setting `auth.local.enableRegistration: false`. 
 - User passwords are securely stored in the database using best practices.
