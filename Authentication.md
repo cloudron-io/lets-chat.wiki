@@ -39,7 +39,7 @@ auth:
 
 ### Security Notes
 
-- If the server is exposed to untrusted users, turn off self-registration by setting `auth.local.enableRegistration: false`. 
+- You can turn off self-registration with the setting `auth.local.enableRegistration: false`. 
 - User passwords are securely stored in the database using best practices.
 - User passwords must match `passwordRegex` in order to be accepted by the system. Change this value so that it matches your organization's password policy. The default value is designed for trusted environments and is too simple for most organization's security policies.
 
