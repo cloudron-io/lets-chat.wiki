@@ -26,7 +26,9 @@ The order in which providers are listed matters; as a user tries to authenticate
 
 ### Local authentication
 
-This is the default form of authentication. Users can authenticate using web forms. Users must first self-register in order to use a Lets Chat server. The default installation assumes the server is installed in a secured environment and all self-registering users are trusted.
+This is the default form of authentication. Users can authenticate using web forms. Users must first self-register in order to use a Lets Chat server. The default authentication settings assume that the server is accessible only by trusted users.
+
+Strongly consider using Kerberos or LDAP for user authentication.
 
 The default local authentication settings are as follows:
 
