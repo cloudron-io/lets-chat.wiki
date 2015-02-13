@@ -43,7 +43,7 @@ npm run-script migrate
 
 ## Running the application
 
-Start the application.
+Ensure that MongoDB is running, and start the application.
 
 ```
 npm start
