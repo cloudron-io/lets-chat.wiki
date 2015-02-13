@@ -1,3 +1,13 @@
+#Fig
+
+We recommend using [Fig](http://www.fig.sh/), which allows you to build and run the Let's Chat Dockerfile with one easy command.
+
+```
+fig up
+```
+
+#Docker
+
 The current Docker file creates a Let's Chat container, with no on-board MongoDB instance. It requires a link to a separate Mongo container.
 
 Make sure you have [Docker](https://www.docker.com/) installed. The following is a basic example of how to use the Dockerfile. We recommend reading documentation and/or tutorials, if you have never used Docker before.
