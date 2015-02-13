@@ -1,6 +1,6 @@
 ## Prerequisites
 
-###### Node.js (0.10+)
+###### Node.js (0.10.x)
 
 See the [official Node.js installation documentation](https://github.com/joyent/node/wiki/Installation).
 
