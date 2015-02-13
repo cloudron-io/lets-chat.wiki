@@ -8,9 +8,9 @@ vagrant up
 
 Access the app at: [http://localhost:5000](http://localhost:5000)
 
-### Important Security Notes
+#### Important Security Notes
 
-See https://github.com/sdelements/lets-chat/wiki/Authentication#local-authentication for details about the default authentication settings. You will likely need to change the settings to reflect your environment.
+See https://github.com/sdelements/lets-chat/wiki/Authentication#local-authentication for details on changing the default authentication settings. The default settings are likely too insecure for your environment.
 
 ###  XMPP
 
