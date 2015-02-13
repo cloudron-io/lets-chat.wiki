@@ -24,6 +24,10 @@ npm install
 cp settings.yml.sample settings.yml
 ```
 
+#### Important Security Notes
+
+See https://github.com/sdelements/lets-chat/wiki/Authentication#local-authentication for details about the default authentication settings. You will likely need to change the settings to reflect your environment.
+
 ## Upgrading
 
 Backup both your installation, and the database.
@@ -42,7 +46,3 @@ npm start
 ```
 
 Party time: [http://localhost:5000](http://localhost:5000)
-
-### Important Security Notes
-
-See https://github.com/sdelements/lets-chat/wiki/Authentication#local-authentication for details about the default authentication settings. You will likely need to change the settings to reflect your environment.
