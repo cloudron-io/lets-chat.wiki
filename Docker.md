@@ -20,6 +20,6 @@ boot2docker ip
 ```
 You can now access the app at ```http://<boot2docker ip>:5000``` or ```http://localhost:5000```
 
-### Important Security Notes
+#### Important Security Notes
 
-See https://github.com/sdelements/lets-chat/wiki/Authentication#local-authentication for details about the default authentication settings. You will likely need to change the settings to reflect your environment.
+See https://github.com/sdelements/lets-chat/wiki/Authentication#local-authentication for details on changing the default authentication settings. The default settings may be too insecure for your environment.
