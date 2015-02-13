@@ -9,6 +9,7 @@
  * [[Files]]
  * [[XMPP]]
  * [[Environment variables]]
+ * [[Avatars]]
 * [[API]]
  * [[Authentication|API: Authentication]]
  * [[Rooms|API: Rooms]]
