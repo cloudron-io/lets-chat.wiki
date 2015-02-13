@@ -10,7 +10,7 @@ Access the app at: [http://localhost:5000](http://localhost:5000)
 
 #### Important Security Notes
 
-See https://github.com/sdelements/lets-chat/wiki/Authentication#local-authentication for details on changing the default authentication settings. The default settings are likely too insecure for your environment.
+See https://github.com/sdelements/lets-chat/wiki/Authentication#local-authentication for details on changing the default authentication settings. The default settings may be too insecure for your environment.
 
 ###  XMPP
 
