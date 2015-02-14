@@ -36,6 +36,7 @@ Below are mappings between the YAML configuration and environment variables.
 | xmpp.tls.enable | LCB_XMPP_TLS_ENABLE |
 | xmpp.tls.key | LCB_XMPP_TLS_KEY |
 | xmpp.tls.cert | LCB_XMPP_TLS_CERT |
+| xmpp.roomCreation | LCB_XMPP_ROOM_CREATION |
 
 ## Files
 
