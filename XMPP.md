@@ -1,8 +1,9 @@
-Enable XMPP-Multi User Chat (MUC) with the following setting:
+Enable XMPP-Multi User Chat (MUC) with the following settings:
 
 ```
 xmpp:
   enable: true
+  xmpp.roomCreation: false
   debug:
     handled: false
     unhandled: false
@@ -35,6 +36,10 @@ To help you debug XMPP set `xmpp.debug` settings:
 
 - `xmpp.debug.handled` outputs to the console the XMPP traffic that is currently supported
 - `xmpp.debug.unhandled` outputs to the console the XMPP traffic which is not yet supported
+
+#### Creating rooms via XMPP
+
+Enable the `xmpp.roomCreation` setting to allow users to create rooms via XMPP.
 
 #### Supported Clients
 
