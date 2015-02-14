@@ -17,3 +17,4 @@
  * [[Users|API: Users]]
  * [[Account|API: Account]]
 * [[Hubot]]
+* [[Integrations]]
