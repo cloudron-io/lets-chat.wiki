@@ -22,11 +22,4 @@ files:
 
 ### S3 file storage
 
-```
-files:
-  s3:
-    accessKeyId:
-    secretAccessKey:
-    bucket:
-    region:
-```
+[See here](https://github.com/sdelements/lets-chat-s3)
