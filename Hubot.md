@@ -1,1 +1,1 @@
-The Lets Chat Hubot is documented and maintained here: https://github.com/hhaidar/hubot-lets-chat
+The Lets Chat Hubot is documented and maintained here: https://github.com/sdelements/hubot-lets-chat
