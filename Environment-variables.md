@@ -52,15 +52,6 @@ Below are mappings between the YAML configuration and environment variables.
 |-----------|--------------|
 | files.local.dir | LCB_FILES_LOCAL_DIR |
 
-### S3
-
-| YAML Path | Env Variable |
-|-----------|--------------|
-| files.s3.accessKeyId | LCB_FILES_S3_ACCESS_KEY_ID |
-| files.s3.secretAccessKey | LCB_FILES_S3_SECRET_ACCESS_KEY |
-| files.s3.bucket | LCB_FILES_S3_BUCKET |
-| files.s3.region | LCB_FILES_S3_REGION |
-
 ## Authentication
 
 | YAML Path | Env Variable |
