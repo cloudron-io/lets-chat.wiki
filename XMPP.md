@@ -1,6 +1,6 @@
 Enable XMPP-Multi User Chat (MUC) with the following settings:
 
-```
+```yml
 xmpp:
   enable: true
   roomCreation: false
