@@ -14,6 +14,7 @@ Below are mappings between the YAML configuration and environment variables.
 |-----------|--------------|
 | http.enable | LCB_HTTP_ENABLE |
 | http.port | LCB_HTTP_PORT |
+| http.host | LCB_HTTP_HOST |
 
 ### HTTPS
 
