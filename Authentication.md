@@ -8,14 +8,14 @@ To configure which authentication are used, modify the ```auth.providers``` prop
 
 The following activates only local authentication.
 
-```
+```yml
 auth:
   providers: [local]
 ```
 
 This activates both Kerberos and local authentication:
 
-```
+```yml
 auth:
   providers: [kerberos, local]
 ```
@@ -34,7 +34,7 @@ Strongly consider using [Kerberos](Authentication#kerberos-authentication) or [L
 
 The default local authentication settings are as follows:
 
-```
+```yml
 auth:
   local:
     enableRegistration: true
@@ -60,7 +60,7 @@ auth:
 
 Minimize password-guessing attacks by throttling login. After `auth.throttling.threshold` failed login attempts for a user, no more attempts can be made until a period of time elapses. This is period of time grows with the number of failed attempts until a maximum of 24 hours is reached.
 
-```
+```yml
 auth:
   throttling:
     enable: true
