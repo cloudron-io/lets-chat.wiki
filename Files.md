@@ -1,6 +1,6 @@
 To configure which file storage provider is used, modify the ```files.provider``` property. Only one provider can be enabled (unlike authentication providers).
 
-```
+```yml
 files:
   enable: true
   provider: local
@@ -14,7 +14,7 @@ files:
 
 ### Local file storage
 
-```
+```yml
 files:
   local:
     dir: uploads
