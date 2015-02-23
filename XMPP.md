@@ -47,3 +47,7 @@ Enable the `xmpp.roomCreation` setting to allow users to create rooms via XMPP.
 - [Pidgin](https://www.pidgin.im/)
 - [Profanity](http://profanity.im/)
 - [Psi](http://psi-im.org/)
+
+#### Connection Issues
+
+1. If you can connect to XMPP, but you can't login - make sure you have configured the XMPP host setting, this is a must.
