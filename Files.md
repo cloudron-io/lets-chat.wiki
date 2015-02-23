@@ -4,6 +4,7 @@ To configure which file storage provider is used, modify the ```files.provider``
 files:
   enable: true
   provider: local
+  maxFileSize: 100000000
   restrictTypes: true
   allowedTypes:
     - 'image/jpeg'
