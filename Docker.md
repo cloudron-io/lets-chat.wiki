@@ -1,4 +1,4 @@
-#Fig
+#Docker Compose
 
 We recommend using [Docker Compose](http://docs.docker.com/compose/install/), which allows you to build and run the Let's Chat Dockerfile with one easy command.
 
