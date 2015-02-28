@@ -1,9 +1,9 @@
 #Fig
 
-We recommend using [Fig](http://www.fig.sh/), which allows you to build and run the Let's Chat Dockerfile with one easy command.
+We recommend using [Docker Compose](http://docs.docker.com/compose/install/), which allows you to build and run the Let's Chat Dockerfile with one easy command.
 
 ```
-fig up
+docker-compose up
 ```
 
 #Docker
