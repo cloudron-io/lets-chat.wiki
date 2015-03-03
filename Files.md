@@ -24,5 +24,5 @@ files:
 
 ### Other Options
 
-[S3](https://github.com/sdelements/lets-chat-s3)
-[Azure](https://github.com/maximilian-krauss/lets-chat-azure)
+* [S3](https://github.com/sdelements/lets-chat-s3)
+* [Azure](https://github.com/maximilian-krauss/lets-chat-azure)
