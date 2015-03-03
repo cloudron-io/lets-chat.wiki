@@ -22,6 +22,7 @@ files:
     dir: uploads
 ```
 
-### S3 file storage
+### Other Options
 
-[See here](https://github.com/sdelements/lets-chat-s3)
+[S3](https://github.com/sdelements/lets-chat-s3)
+[Azure](https://github.com/maximilian-krauss/lets-chat-azure)
