@@ -53,9 +53,6 @@ Enable the `xmpp.roomCreation` setting to allow users to create rooms via XMPP.
 - [Xabber](https://play.google.com/store/apps/details?id=com.xabber.android)
 - [Talkonaut](https://play.google.com/store/apps/details?id=com.talkonaut.android)
 
-##### Blackberry
-- [IM+](https://appworld.blackberry.com/webstore/content/6911/)
-
 #### Connection Issues
 
 1. If you can connect to XMPP, but you can't login - make sure you have configured the XMPP host setting, this is a must.
