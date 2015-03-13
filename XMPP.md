@@ -43,10 +43,18 @@ Enable the `xmpp.roomCreation` setting to allow users to create rooms via XMPP.
 
 #### Supported Clients
 
+##### Desktop
 - [Adium](https://adium.im/)
 - [Pidgin](https://www.pidgin.im/)
 - [Profanity](http://profanity.im/)
 - [Psi](http://psi-im.org/)
+
+##### Android
+- [Xabber](https://play.google.com/store/apps/details?id=com.xabber.android)
+- [Talkonaut](https://play.google.com/store/apps/details?id=com.talkonaut.android)
+
+##### Blackberry
+- [IM+](https://appworld.blackberry.com/webstore/content/6911/)
 
 #### Connection Issues
 
