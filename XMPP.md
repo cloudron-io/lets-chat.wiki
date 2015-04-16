@@ -8,7 +8,7 @@ xmpp:
     handled: false
     unhandled: false
   port: 5222
-  host: localhost
+  domain: mycompany.com
   tls:
     enable: true
     key: ./server.key
@@ -17,11 +17,11 @@ xmpp:
 
 #### Connection Details
 
-* Users connect to `xmpp.port` and authenticate with *username*@`xmpp.host`
+* Users connect to `xmpp.port` and authenticate with *username*@`xmpp.domain`
 
 * Users retrieve the room list from conference host:
 
-  - conference.`xmpp.host`
+  - conference.`xmpp.domain`
 
 #### Secure Messaging (TLS Support)
 
@@ -52,7 +52,3 @@ Enable the `xmpp.roomCreation` setting to allow users to create rooms via XMPP.
 ##### Android
 - [Xabber](https://play.google.com/store/apps/details?id=com.xabber.android)
 - [Talkonaut](https://play.google.com/store/apps/details?id=com.talkonaut.android)
-
-#### Connection Issues
-
-1. If you can connect to XMPP, but you can't login - make sure you have configured the XMPP host setting, this is a must.
