@@ -1,10 +1,10 @@
 ## Prerequisites
 
-###### Node.js (0.10.x)
+###### Node.js (0.10+)
 
 See the [official Node.js installation documentation](https://github.com/joyent/node/wiki/Installation).
 
-###### MongoDB (2.0+)
+###### MongoDB (2.6+)
 
 See the [official MongoDB installation documentation](http://docs.mongodb.org/manual/installation/).
 
