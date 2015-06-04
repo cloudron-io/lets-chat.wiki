@@ -10,6 +10,7 @@
  * [[XMPP]]
  * [[Environment variables]]
  * [[Avatars]]
+ * [[i18n]]
 * [[API]]
  * [[Authentication|API: Authentication]]
  * [[Rooms|API: Rooms]]
