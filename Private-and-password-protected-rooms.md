@@ -1,4 +1,4 @@
-To enable this feature, add the followig to your settings.yml file:
+To enable this feature, add the following to your settings.yml file:
 
 ```
 rooms:
