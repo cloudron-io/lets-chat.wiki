@@ -11,6 +11,7 @@
  * [[Environment variables]]
  * [[Avatars]]
  * [[i18n]]
+ * [[Private and password-protected rooms]]
 * [[API]]
  * [[Authentication|API: Authentication]]
  * [[Rooms|API: Rooms]]
