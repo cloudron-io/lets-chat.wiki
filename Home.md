@@ -12,6 +12,7 @@
  * [[Avatars]]
  * [[i18n]]
  * [[Private and password-protected rooms]]
+ * [[Direct 1-to-1 chats]]
 * [[API]]
  * [[Authentication|API: Authentication]]
  * [[Rooms|API: Rooms]]
