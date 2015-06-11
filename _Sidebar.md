@@ -1,5 +1,5 @@
 * [[Installation]]
- * [[Docker]]
+ * [Docker](https://registry.hub.docker.com/u/sdelements/lets-chat/)
  * [[Heroku]]
  * [[Vagrant]]
 * [[Configuration]]
