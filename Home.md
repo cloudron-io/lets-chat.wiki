@@ -1,7 +1,7 @@
 ![Let's Chat](http://i.imgur.com/EiGaST7.png)
 
 * [[Installation]]
- * [[Docker]]
+ * [Docker](https://registry.hub.docker.com/u/sdelements/lets-chat/)
  * [[Heroku]]
  * [[Vagrant]]
 * [[Configuration]]
