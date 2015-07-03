@@ -50,5 +50,6 @@ Enable the `xmpp.roomCreation` setting to allow users to create rooms via XMPP.
 - [Psi](http://psi-im.org/)
 
 ##### Android
+- [Conversations](https://play.google.com/store/apps/details?id=eu.siacs.conversations)
 - [Xabber](https://play.google.com/store/apps/details?id=com.xabber.android)
 - [Talkonaut](https://play.google.com/store/apps/details?id=com.talkonaut.android)
