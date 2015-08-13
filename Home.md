@@ -4,6 +4,7 @@
  * [Docker](https://registry.hub.docker.com/u/sdelements/lets-chat/)
  * [[Heroku]]
  * [[Vagrant]]
+ * [Sloppy.io](https://github.com/sloppyio/quickstarters/tree/master/letschat)
 * [[Configuration]]
  * [[Authentication]]
  * [[Files]]
