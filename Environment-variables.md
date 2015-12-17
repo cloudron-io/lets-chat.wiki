@@ -34,7 +34,7 @@ Below are mappings between the YAML configuration and environment variables.
 | xmpp.debug.handled | LCB_XMPP_DEBUG_HANDLED |
 | xmpp.debug.unhandled | LCB_XMPP_DEBUG_UNHANDLED |
 | xmpp.port | LCB_XMPP_PORT |
-| xmpp.host | LCB_XMPP_HOST |
+| xmpp.domain | LCB_XMPP_DOMAIN |
 | xmpp.tls.enable | LCB_XMPP_TLS_ENABLE |
 | xmpp.tls.key | LCB_XMPP_TLS_KEY |
 | xmpp.tls.cert | LCB_XMPP_TLS_CERT |
