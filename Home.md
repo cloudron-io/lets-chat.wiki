@@ -5,6 +5,7 @@
  * [[Heroku]]
  * [[Vagrant]]
  * [Sloppy.io](https://github.com/sloppyio/quickstarters/tree/master/letschat)
+ * [[Cloudron]]
 * [[Configuration]]
  * [[Authentication]]
  * [[Files]]
