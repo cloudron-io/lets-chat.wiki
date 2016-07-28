@@ -1,6 +1,6 @@
 # Easy deployment
 
-[Cloudron.io](https://cloudron.io) has a Let's Chat app that can be installed on your Cloudron Smartserver.
+[Cloudron.io](https://cloudron.io) has a Let's Chat app that can be installed on your Cloudron.
 
 [![Install](https://cloudron.io/img/button32.png)](https://cloudron.io/appstore.html#io.github.sdelements.lets_chat.cloudronapp)
 
